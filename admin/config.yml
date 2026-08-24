@@ -1,0 +1,113 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/images/uploads"
+public_folder: "assets/images/uploads"
+
+collections:
+  - name: "site"
+    label: "Portfolio Content"
+    files:
+      - file: "content/projects.json"
+        label: "Profile & Projects"
+        name: "site"
+        fields:
+          - label: "Profile"
+            name: "profile"
+            widget: "object"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Role", name: "role", widget: "string"}
+              - {label: "Photo", name: "photo", widget: "image"}
+              - {label: "Phone", name: "phone", widget: "string"}
+              - {label: "Email", name: "email", widget: "string"}
+              - {label: "Behance URL", name: "behance", widget: "string"}
+              - {label: "Location", name: "location", widget: "string"}
+              - {label: "Status", name: "status", widget: "string"}
+
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{title}} — {{category}}"
+            fields:
+              - label: "Slug"
+                name: "slug"
+                widget: "string"
+                hint: "Unique, no spaces — e.g. summer-sale-flyer. Used internally, never shown."
+              - {label: "Title", name: "title", widget: "string"}
+              - label: "Featured on homepage"
+                name: "featured"
+                widget: "boolean"
+                default: false
+                hint: "Featured projects get a large spread near the top. Keep this to 3–4 max."
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options: ["flyers", "branding", "digital", "video"]
+                hint: "Use 'video' only for actual video/motion pieces."
+              - label: "Tag / meta label"
+                name: "tag"
+                widget: "string"
+                required: false
+                hint: "Short label shown on the card, e.g. '2-Page Flyer' or 'Weekly Series'"
+              - label: "Description"
+                name: "description"
+                widget: "text"
+                required: false
+                hint: "Only shown for Featured projects."
+              - label: "Tools Used"
+                name: "tools"
+                widget: "select"
+                multiple: true
+                required: false
+                options:
+                  - "InDesign"
+                  - "Photoshop"
+                  - "Illustrator"
+                  - "After Effects"
+                  - "Premiere Pro"
+                  - "WordPress"
+                  - "Python"
+                  - "JSX Script"
+                  - "AI-Assisted"
+                  - "Google Apps Script"
+              - label: "Stats"
+                name: "stats"
+                widget: "list"
+                required: false
+                hint: "Only shown for Featured projects, e.g. 26 / Pages, 69 / Outlets."
+                fields:
+                  - {label: "Value", name: "value", widget: "string"}
+                  - {label: "Label", name: "label", widget: "string"}
+              - label: "Cover Image"
+                name: "cover"
+                widget: "image"
+                hint: "Shown on the card / thumbnail."
+              - label: "Gallery Images"
+                name: "gallery"
+                widget: "list"
+                required: false
+                hint: "Add every page you want visible in the click-to-view gallery. Leave empty for video projects."
+                field: {label: "Image", name: "image", widget: "image"}
+              - label: "Video"
+                name: "video"
+                widget: "object"
+                required: false
+                hint: "Only fill this in for video/motion projects."
+                fields:
+                  - label: "Duration"
+                    name: "duration"
+                    widget: "string"
+                    required: false
+                    hint: "e.g. 0:52"
+                  - label: "YouTube Video ID (preferred)"
+                    name: "youtube_id"
+                    widget: "string"
+                    required: false
+                    hint: "Upload the video to YouTube as Unlisted, then paste just the ID from the URL (youtube.com/watch?v=THIS_PART)."
+                  - label: "Or: self-hosted video file"
+                    name: "file"
+                    widget: "file"
+                    required: false
+                    hint: "Only use this if you're not using YouTube. Keep files small (under ~5MB) — large videos slow the whole site down."

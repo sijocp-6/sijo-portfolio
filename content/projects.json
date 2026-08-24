@@ -1,0 +1,446 @@
+{
+  "profile": {
+    "name": "Sijo Poulose",
+    "role": "Creative Designer · Retail",
+    "photo": "assets/images/profile_photo.png",
+    "phone": "+971 56 895 3769",
+    "email": "sijocp6@gmail.com",
+    "behance": "https://www.behance.net/sijocp",
+    "location": "Dubai Industrial City, UAE",
+    "status": "Available — 1 Month Notice"
+  },
+  "projects": [
+    {
+      "slug": "almadina-carnival",
+      "title": "Al Madina 16th Anniversary Carnival",
+      "featured": true,
+      "category": "flyers",
+      "tag": "26-Page Catalog",
+      "description": "A 26-page multi-category promotional catalog for Al Madina Hypermarket's anniversary campaign — electronics, fashion, groceries, beauty and home essentials, built for print and digital distribution across 69 outlets.",
+      "tools": [
+        "InDesign",
+        "Photoshop",
+        "JSX Script"
+      ],
+      "stats": [
+        {
+          "value": "26",
+          "label": "Pages"
+        },
+        {
+          "value": "69",
+          "label": "Outlets"
+        },
+        {
+          "value": "8+",
+          "label": "Categories"
+        }
+      ],
+      "cover": "assets/images/almadina/almadina_01.jpg",
+      "gallery": [
+        "assets/images/almadina/almadina_01.jpg",
+        "assets/images/almadina/almadina_02.jpg",
+        "assets/images/almadina/almadina_03.jpg",
+        "assets/images/almadina/almadina_04.jpg",
+        "assets/images/almadina/almadina_05.jpg",
+        "assets/images/almadina/almadina_06.jpg",
+        "assets/images/almadina/almadina_07.jpg",
+        "assets/images/almadina/almadina_08.jpg",
+        "assets/images/almadina/almadina_09.jpg",
+        "assets/images/almadina/almadina_10.jpg",
+        "assets/images/almadina/almadina_11.jpg",
+        "assets/images/almadina/almadina_12.jpg",
+        "assets/images/almadina/almadina_13.jpg",
+        "assets/images/almadina/almadina_14.jpg",
+        "assets/images/almadina/almadina_15.jpg",
+        "assets/images/almadina/almadina_16.jpg",
+        "assets/images/almadina/almadina_17.jpg",
+        "assets/images/almadina/almadina_18.jpg",
+        "assets/images/almadina/almadina_19.jpg",
+        "assets/images/almadina/almadina_20.jpg",
+        "assets/images/almadina/almadina_21.jpg",
+        "assets/images/almadina/almadina_22.jpg",
+        "assets/images/almadina/almadina_23.jpg",
+        "assets/images/almadina/almadina_24.jpg",
+        "assets/images/almadina/almadina_25.jpg",
+        "assets/images/almadina/almadina_26.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "hypermarket-weekly",
+      "title": "Hypermarket Weekly Flyer Design",
+      "featured": true,
+      "category": "flyers",
+      "tag": "Weekly Series",
+      "description": "An ongoing weekly promotional flyer series balancing bold offer callouts with clean product photography — built for fast turnaround while keeping brand identity consistent issue to issue.",
+      "tools": [
+        "InDesign",
+        "Photoshop"
+      ],
+      "stats": [
+        {
+          "value": "11",
+          "label": "Pages / Issue"
+        },
+        {
+          "value": "52",
+          "label": "Issues / Year"
+        },
+        {
+          "value": "A3/A4",
+          "label": "Print Formats"
+        }
+      ],
+      "cover": "assets/images/hyper/hyper_01.jpg",
+      "gallery": [
+        "assets/images/hyper/hyper_01.jpg",
+        "assets/images/hyper/hyper_02.jpg",
+        "assets/images/hyper/hyper_03.jpg",
+        "assets/images/hyper/hyper_04.jpg",
+        "assets/images/hyper/hyper_05.jpg",
+        "assets/images/hyper/hyper_06.jpg",
+        "assets/images/hyper/hyper_07.jpg",
+        "assets/images/hyper/hyper_08.jpg",
+        "assets/images/hyper/hyper_09.jpg",
+        "assets/images/hyper/hyper_10.jpg",
+        "assets/images/hyper/hyper_11.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "mango-market-weekly",
+      "title": "Mango Market Weekly Promotional Flyer",
+      "featured": true,
+      "category": "flyers",
+      "tag": "Spin & Win Campaign",
+      "description": "A full-format multi-page flyer covering household, grocery and fresh produce categories — paired with a playful Spin & Win promotional mechanic layered on top of structured pricing grids.",
+      "tools": [
+        "InDesign",
+        "Photoshop"
+      ],
+      "stats": [
+        {
+          "value": "4",
+          "label": "Pages"
+        },
+        {
+          "value": "3",
+          "label": "Categories"
+        },
+        {
+          "value": "1",
+          "label": "Game Mechanic"
+        }
+      ],
+      "cover": "assets/images/mango/mango_01.jpg",
+      "gallery": [
+        "assets/images/mango/mango_01.jpg",
+        "assets/images/mango/mango_02.jpg",
+        "assets/images/mango/mango_03.jpg",
+        "assets/images/mango/mango_04.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "3d-theme",
+      "title": "Explore the Unexpected — 3D Flyer Theme",
+      "featured": false,
+      "category": "flyers",
+      "tag": "3D Type",
+      "description": "",
+      "tools": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "stats": [],
+      "cover": "assets/images/3d_theme.jpg",
+      "gallery": [
+        "assets/images/3d_theme.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "electronics-deals",
+      "title": "Electronics Deals",
+      "featured": false,
+      "category": "flyers",
+      "tag": "2-Page Flyer",
+      "description": "",
+      "tools": [
+        "InDesign",
+        "Photoshop"
+      ],
+      "stats": [],
+      "cover": "assets/images/electronics/electronics_01.jpg",
+      "gallery": [
+        "assets/images/electronics/electronics_01.jpg",
+        "assets/images/electronics/electronics_02.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "electronic-deals",
+      "title": "Electronic Deals",
+      "featured": false,
+      "category": "flyers",
+      "tag": "Single Flyer",
+      "description": "",
+      "tools": [
+        "InDesign",
+        "Photoshop"
+      ],
+      "stats": [],
+      "cover": "assets/images/electronic_deals.jpg",
+      "gallery": [
+        "assets/images/electronic_deals.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "cool-fresh-deals",
+      "title": "Cool and Fresh Deals",
+      "featured": false,
+      "category": "flyers",
+      "tag": "Single Flyer",
+      "description": "",
+      "tools": [
+        "InDesign",
+        "Photoshop"
+      ],
+      "stats": [],
+      "cover": "assets/images/cool_fresh_deals.jpg",
+      "gallery": [
+        "assets/images/cool_fresh_deals.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "garments-deals",
+      "title": "Garments Deals",
+      "featured": false,
+      "category": "flyers",
+      "tag": "2-Page Flyer",
+      "description": "",
+      "tools": [
+        "InDesign",
+        "Photoshop"
+      ],
+      "stats": [],
+      "cover": "assets/images/garments/garments_01.jpg",
+      "gallery": [
+        "assets/images/garments/garments_01.jpg",
+        "assets/images/garments/garments_02.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "ramadan-socks",
+      "title": "Ramadan Offer — Socks",
+      "featured": false,
+      "category": "flyers",
+      "tag": "Single Flyer",
+      "description": "",
+      "tools": [
+        "InDesign",
+        "Photoshop"
+      ],
+      "stats": [],
+      "cover": "assets/images/ramadan_socks.jpg",
+      "gallery": [
+        "assets/images/ramadan_socks.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "id-card",
+      "title": "Employee ID Card Design",
+      "featured": false,
+      "category": "branding",
+      "tag": "Print",
+      "description": "",
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "stats": [],
+      "cover": "assets/images/id_card.jpg",
+      "gallery": [
+        "assets/images/id_card.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "uniform-tshirt",
+      "title": "Uniform T-Shirt Design",
+      "featured": false,
+      "category": "branding",
+      "tag": "Apparel",
+      "description": "",
+      "tools": [
+        "Illustrator"
+      ],
+      "stats": [],
+      "cover": "assets/images/uniform/uniform_01.jpg",
+      "gallery": [
+        "assets/images/uniform/uniform_01.jpg",
+        "assets/images/uniform/uniform_02.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "social-media",
+      "title": "Social Media — Multi-Client Campaigns",
+      "featured": false,
+      "category": "digital",
+      "tag": "Social",
+      "description": "",
+      "tools": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "stats": [],
+      "cover": "assets/images/social/social_01.jpg",
+      "gallery": [
+        "assets/images/social/social_01.jpg",
+        "assets/images/social/social_02.jpg",
+        "assets/images/social/social_03.jpg",
+        "assets/images/social/social_04.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "website-tourism",
+      "title": "Website Design — Tourism",
+      "featured": false,
+      "category": "digital",
+      "tag": "Web",
+      "description": "",
+      "tools": [
+        "WordPress"
+      ],
+      "stats": [],
+      "cover": "assets/images/website_tourism.jpg",
+      "gallery": [
+        "assets/images/website_tourism.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "website-page",
+      "title": "Website Page Design",
+      "featured": false,
+      "category": "digital",
+      "tag": "Web",
+      "description": "",
+      "tools": [
+        "WordPress"
+      ],
+      "stats": [],
+      "cover": "assets/images/website_page.jpg",
+      "gallery": [
+        "assets/images/website_page.jpg"
+      ],
+      "video": null
+    },
+    {
+      "slug": "eid-mubarak-2025",
+      "title": "Eid Mubarak 2025",
+      "featured": false,
+      "category": "video",
+      "tag": "LED / Story",
+      "description": "",
+      "tools": [
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "stats": [],
+      "cover": "assets/images/poster_eid.jpg",
+      "gallery": [],
+      "video": {
+        "duration": "0:52",
+        "youtube_id": "X3j0MxsVks8",
+        "file": "assets/videos/eid_mubarak.mp4"
+      }
+    },
+    {
+      "slug": "onam-offer",
+      "title": "Onam Offer — Central Hypermarket",
+      "featured": false,
+      "category": "video",
+      "tag": "LED / Story",
+      "description": "",
+      "tools": [
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "stats": [],
+      "cover": "assets/images/poster_onam.jpg",
+      "gallery": [],
+      "video": {
+        "duration": "0:35",
+        "youtube_id": "3kMcsxXYnuo",
+        "file": "assets/videos/onam_offer.mp4"
+      }
+    },
+    {
+      "slug": "christmas-2024",
+      "title": "Christmas 2024",
+      "featured": false,
+      "category": "video",
+      "tag": "LED / Story",
+      "description": "",
+      "tools": [
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "stats": [],
+      "cover": "assets/images/poster_christmas.jpg",
+      "gallery": [],
+      "video": {
+        "duration": "0:21",
+        "youtube_id": "s3QgwnFiMqA",
+        "file": "assets/videos/christmas_video.mp4"
+      }
+    },
+    {
+      "slug": "central-logo-reveal",
+      "title": "Central Hypermarket — Logo Reveal",
+      "featured": false,
+      "category": "video",
+      "tag": "Motion",
+      "description": "",
+      "tools": [
+        "After Effects"
+      ],
+      "stats": [],
+      "cover": "assets/images/poster_central_logo.jpg",
+      "gallery": [],
+      "video": {
+        "duration": "0:05",
+        "youtube_id": "47_AE6Xcbdo",
+        "file": "assets/videos/central_logo.mp4"
+      }
+    },
+    {
+      "slug": "ramadan-suhoor",
+      "title": "Ramadan Suhoor Party Invitation",
+      "featured": false,
+      "category": "video",
+      "tag": "LED / Story",
+      "description": "",
+      "tools": [
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "stats": [],
+      "cover": "assets/images/ramadan_suhoor.jpg",
+      "gallery": [],
+      "video": {
+        "duration": "0:30",
+        "youtube_id": "cHz8Tlvb7uA",
+        "file": null
+      }
+    }
+  ]
+}

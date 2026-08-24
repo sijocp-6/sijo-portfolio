@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sijo Poulose — Creative Designer, Retail</title>
+<meta name="description" content="Creative Designer specializing in retail flyer production, campaign design, and motion graphics for hypermarkets across the UAE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project viewer">
+  <div class="lb-top">
+    <div><span class="lb-title" id="lb-title"></span><span class="lb-count" id="lb-count"></span></div>
+    <button class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="lb-stage">
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous page">&#10094;</button>
+    <div id="lb-content"></div>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next page">&#10095;</button>
+  </div>
+  <div class="lb-thumbs" id="lb-thumbs"></div>
+</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo">SIJO<span>.</span>P</div>
+    <nav class="nav-links">
+      <a href="#work">Featured</a>
+      <a href="#selected">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="tag nav-cta">Let's Talk</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Creative Designer &middot; Retail &middot; Dubai, UAE</div>
+      <h1 class="headline">I DESIGN THE<br>FLYERS DUBAI<br><span class="accent">SHOPS RUN ON.</span></h1>
+      <p class="hero-sub">4+ years turning weekly price lists into flyers, LED videos and campaigns for hypermarkets across the UAE &mdash; currently producing for <b>69 outlets</b> at Al Madina Group.</p>
+      <div class="hero-ctas">
+        <a href="#work" class="btn-outline">See the work</a>
+        <a href="#contact" class="tag">Get in touch</a>
+      </div>
+      <div class="stat-row">
+        <span class="tag tag-ghost">4+ YRS EXP</span>
+        <span class="tag tag-ghost">69 OUTLETS</span>
+        <span class="tag tag-ghost">26-PG CAMPAIGNS</span>
+        <span class="tag tag-ghost">4 FLYERS / WK</span>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="photo-ring"></div>
+      <div class="hero-photo"><img id="profile-photo" src="assets/images/profile_photo.png" alt="Sijo Poulose"></div>
+      <div class="photo-badge"><span class="tag">Available Now</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span>Al Madina Group</span><span>Central Hypermarket</span><span>Mango Market</span><span>Eram Technologies</span><span>Leehans Gym</span>
+    <span>Al Madina Group</span><span>Central Hypermarket</span><span>Mango Market</span><span>Eram Technologies</span><span>Leehans Gym</span>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Featured Campaigns</div>
+      <h2>Full campaigns,<br>start to finish.</h2>
+    </div>
+    <div class="featured-list" id="featured-list"></div>
+  </div>
+</section>
+
+<section id="selected" style="background:var(--paper-soft);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Selected Work</div>
+      <h2>More from the shelf.</h2>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="flyers">Flyers</button>
+      <button class="filter-btn" data-filter="branding">Branding</button>
+      <button class="filter-btn" data-filter="digital">Digital</button>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="group-label reveal">Motion &amp; Video</div>
+    <p class="reveal" style="color:var(--ink-soft);font-size:14.5px;margin-bottom:30px;max-width:560px;">Full clips, played in place &mdash; not cropped previews. Sound is included where the original has it.</p>
+    <div class="grid" id="video-grid"></div>
+
+    <div class="behance-note reveal">
+      <p>This page shows a curated selection. For full case studies, additional flyer pages, and the complete project list, see the tools and process notes on Behance.</p>
+      <a id="behance-link" href="#" target="_blank" rel="noopener">View full portfolio on Behance &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-inner">
+    <div class="about-side reveal">
+      <span class="tag">Currently</span>
+      <div class="about-stats">
+        <div><b>4+</b><span>Years Experience</span></div>
+        <div><b>69</b><span>Outlets Served</span></div>
+        <div><b>4</b><span>Flyers / Week</span></div>
+        <div><b>6</b><span>Social Accounts</span></div>
+      </div>
+    </div>
+    <div class="about-body reveal">
+      <div class="eyebrow">About</div>
+      <h2 style="font-family:'Archivo Black',sans-serif;font-size:clamp(26px,3vw,38px);margin-bottom:24px;line-height:1.1;">From price list to<br>print-ready, mostly<br>on my own.</h2>
+      <p>I'm Sijo, a creative designer based in Dubai. Most weeks that means 3&ndash;4 promotional flyers, up to 16 pages each, moving from raw pricing sheets to press-ready InDesign files &mdash; plus the LED screens, social posts and videos that go alongside them.</p>
+      <p>I write my own <b>InDesign automation scripts</b> and built a small AI-assisted tool for product sourcing, background removal and Excel cleanup, so more of the week goes into the design and less into the setup.</p>
+      <div class="skills">
+        <span class="skill-chip">Flyer Production</span>
+        <span class="skill-chip">InDesign Automation (JSX)</span>
+        <span class="skill-chip">Python Scripting</span>
+        <span class="skill-chip">Photoshop &amp; Illustrator</span>
+        <span class="skill-chip">Premiere Pro &amp; After Effects</span>
+        <span class="skill-chip">AI-Assisted Design</span>
+        <span class="skill-chip">Social &amp; Paid Ads</span>
+        <span class="skill-chip">WordPress Management</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow reveal">Get In Touch</div>
+    <h2 class="reveal">Let's put your next<br>campaign on the shelf.</h2>
+    <div class="contact-grid reveal">
+      <div class="contact-links" id="contact-links-1"></div>
+      <div class="contact-links" id="contact-links-2"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>&copy; 2026 Sijo Poulose</span>
+    <span>Designed &amp; built by Sijo Poulose</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script>
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", user => {
+      if (!user) {
+        window.netlifyIdentity.on("login", () => { document.location.href = "/admin/"; });
+      }
+    });
+  }
+</script>
+</body>
+</html>
