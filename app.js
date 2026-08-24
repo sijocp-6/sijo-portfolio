@@ -47,7 +47,36 @@ async function init() {
   renderVideoGrid(data.projects.filter(p => !p.featured && p.category === "video"));
   setupReveal();
   setupFilters();
+  setupMobileNav();
   setupLightbox();
+}
+
+function setupMobileNav() {
+  try {
+    const toggle = document.getElementById("nav-toggle");
+    const links = document.getElementById("nav-links");
+    if (!toggle || !links) return;
+
+    toggle.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggle.classList.toggle("open");
+      links.classList.toggle("nav-active");
+    });
+
+    document.querySelectorAll("#nav-links a").forEach(a => {
+      a.addEventListener("click", () => {
+        toggle.classList.remove("open");
+        links.classList.remove("nav-active");
+      });
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!links.contains(e.target) && !toggle.contains(e.target)) {
+        toggle.classList.remove("open");
+        links.classList.remove("nav-active");
+      }
+    });
+  } catch (err) {}
 }
 
 function renderProfile(profile) {
@@ -87,9 +116,8 @@ function renderFeatured(items) {
     const num = String(i + 1).padStart(2, "0");
     const g = p.gallery && p.gallery.length ? p.gallery : [p.cover];
     const imgs = g.slice(0, 2);
-    const widths = imgs.length > 1 ? ["52%", "48%"] : ["100%"];
     const imgsHtml = imgs.map((src, idx) =>
-      `<img src="${esc(src)}" alt="${esc(p.title)}" style="width:${widths[idx]};">`
+      `<img class="feature-img feature-img-${idx}" src="${esc(src)}" alt="${esc(p.title)}">`
     ).join("");
     const statsHtml = (p.stats || []).map(s =>
       `<div class="fstat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`
@@ -292,6 +320,26 @@ function setupLightbox() {
         openLightbox(e.target.closest("[data-gallery]").dataset.gallery);
       }
     });
+
+    let touchStartX = 0;
+    let touchEndX = 0;
+
+    lbContent.addEventListener("touchstart", (e) => {
+      if (e.touches && e.touches.length === 1) {
+        touchStartX = e.touches[0].clientX;
+      }
+    }, { passive: true });
+
+    lbContent.addEventListener("touchend", (e) => {
+      if (e.changedTouches && e.changedTouches.length === 1) {
+        touchEndX = e.changedTouches[0].clientX;
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 40) {
+          if (diff > 0) lbNext();
+          else lbPrev();
+        }
+      }
+    }, { passive: true });
 
     document.getElementById("lb-close").addEventListener("click", closeLightbox);
     lbPrevBtn.addEventListener("click", lbPrev);
